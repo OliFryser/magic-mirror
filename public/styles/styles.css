@@ -1,0 +1,77 @@
+:root {
+    --primary-bg-color: #30343f; /* global scope */
+    --secondary-bg-color: #748cab; /* global scope */
+    --primary-accent-color: #7ddf64; /* global scope */
+    --secondary-accent-color: #aed9e0; /* global scope */
+}
+
+html {
+    background-color: var(--primary-bg-color);
+}
+
+* {
+    color: #ffffff !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+#root-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.news-items::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+.news-items {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    width: 100%;
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+.news-item {
+    flex: 0 0 auto;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--secondary-bg-color);
+    border-radius: 6px;
+    padding: 12px;
+    margin: 6px;
+}
+
+.news-item:hover {
+    background-color: var(--secondary-accent-color);
+}
+
+.plain-link {
+    color: inherit; /* Use the surrounding text color */
+    text-decoration: none; /* Remove underline */
+    cursor: pointer; /* Optional: still shows pointer on hover */
+}
+
+.news-item__title {
+    font-weight: bold;
+    margin: 0;
+}
+
+.news-item__description {
+    font-size: medium;
+    margin: 0px;
+    margin-top: 12px;
+}
+
+.news-item__image {
+    margin-top: 12px;
+    border-radius: 6px;
+    width: 100%;
+}
